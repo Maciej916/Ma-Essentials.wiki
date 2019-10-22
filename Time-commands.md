@@ -1,4 +1,4 @@
 | Command | Arguments | Descrption                    | Player | Operator |
 |---------|-----------|-------------------------------|--------|----------|
-| /day    | -         | Set time to day in overworld  |        |     x    |
-| /night  | -         | Set time to nightin overworld |        |     x    |
+| /day    | `-`         | Set time to day in overworld  |        |     x    |
+| /night  | `-`         | Set time to nightin overworld |        |     x    |
