@@ -1,1 +1,1 @@
-Welcome to the Ma-Essentials wiki!
+# Welcome to the Ma Essentials wiki!
