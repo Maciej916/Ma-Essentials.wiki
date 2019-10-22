@@ -1,6 +1,6 @@
 | Command   | Arguments                      | Descrption             | Player  | Operator |
 |-----------|--------------------------------|------------------------|---------|----------|
-|  /mute    | <targerPlayer> <time> <reason> |  Mute player on chat   |         |  x       |
+|  /mute    | <targerPlayer> <time> <reason>a |  Mute player on chat   |         |  x       |
 |  /unmute  | <targerPlayer>                 |  Unmute player on chat |         |  x       |
 
 Time formatting: [URL](https://github.com/Maciej916/Ma-Essentials/wiki/Time-patterns)
