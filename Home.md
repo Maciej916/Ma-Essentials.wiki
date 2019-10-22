@@ -5,6 +5,8 @@ This plugins adds usefoul commands like /sethome, /tpa, /spawn, /day ect. to the
 ## Commands
 * [Time commands](https://github.com/Maciej916/Ma-Essentials/wiki/Time-commands)
 
+***
+
 
 
 ## Others
