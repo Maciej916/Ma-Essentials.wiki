@@ -1,3 +1,2 @@
-![Logo](https://i.imgur.com/ttULZNi.png)
-# Commands
+## Commands
 * [Time commands](234)
