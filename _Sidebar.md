@@ -8,6 +8,7 @@
 * [Teleport request](https://github.com/Maciej916/Ma-Essentials/wiki/Teleport-request-commands)
 * [Mute](https://github.com/Maciej916/Ma-Essentials/wiki/Mute-commands)
 * [Kits](https://github.com/Maciej916/Ma-Essentials/wiki/Kits)
+* [Other](https://github.com/Maciej916/Ma-Essentials/wiki/Other)
 
 ## Others
 * [Time patterns](https://github.com/Maciej916/Ma-Essentials/wiki/Time-patterns)
