@@ -1,6 +1,7 @@
 | Command   | Arguments  | Descrption          | Player  | Operator |
 |-----------|------------|---------------------|---------|----------|
 |  /kit     | `<kitName>`  |  Give kit to player |   x     |  x       |
+| /kits     | `-`          | List of available kits                                     |  x      |  x       |
 
 You can now setup kits in **kits.json** by default there is 2 kits tools and enderchest.
 
