@@ -13,3 +13,4 @@
 | /up       |  `<number>`                       | Teleports you x blocks up                               |         | x        |
 | /kits     |  `-`                               | List of available kits                                  | x       | x        |
 | /warps    |  `-`                               | List of available warps                                 | x       | x        |
+| /trash    | `-`                               | Open trash inventory, all items will be deleted when close | x       | x        |
