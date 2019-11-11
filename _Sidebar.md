@@ -6,7 +6,7 @@
 * [Home](https://github.com/Maciej916/Ma-Essentials/wiki/Home-commands)
 * [Warp](https://github.com/Maciej916/Ma-Essentials/wiki/Warp-commands)
 * [Teleport request](https://github.com/Maciej916/Ma-Essentials/wiki/Teleport-request-commands)
-* [Mute](https://github.com/Maciej916/Ma-Essentials/wiki/Mute-commands)
+* [Admin](https://github.com/Maciej916/Ma-Essentials/wiki/Admin-commands)
 * [Kits](https://github.com/Maciej916/Ma-Essentials/wiki/Kits)
 * [Other](https://github.com/Maciej916/Ma-Essentials/wiki/Other)
 
