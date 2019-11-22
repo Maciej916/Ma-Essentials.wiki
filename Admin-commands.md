@@ -14,7 +14,9 @@
 | /top        | `-`                               | Teleport to the highest block at your current position |         |  x       |
 | /speed      | `<speed> <none, targetPlayer>`    | Change player walk or fly speed                        |         |  x       |
 | /up         |  `<number>`                       | Teleports you x blocks up                              |         |  x       |
-
+| /tempban    | `<targetPlayer> <time> <reaon>`   | Ban player                                             |         |  x       |
+| /unban      | `<targetPlayer>`                  | Unban player                                           |         |  x       |
+| /check      | `<bans,mutes>`                    | Check players bans/mutes                               |         |  x       |
 
 
 Time formatting: [URL](https://github.com/Maciej916/Ma-Essentials/wiki/Time-patterns)
