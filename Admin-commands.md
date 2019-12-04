@@ -17,7 +17,7 @@
 | /tempban    | `<targetPlayer> <time> <reaon>`   | Ban player                                             |         |  x       |
 | /unban      | `<targetPlayer>`                  | Unban player                                           |         |  x       |
 | /check      | `<bans,mutes>`                    | Check players bans/mutes                               |         |  x       |
-
+| /head       | `<targetPlayer> <none:amount>`    | Gives you player head                                  |         |  x       |
 
 Time formatting: [URL](https://github.com/Maciej916/Ma-Essentials/wiki/Time-patterns)
 
