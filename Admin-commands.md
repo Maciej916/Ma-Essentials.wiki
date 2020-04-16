@@ -1,7 +1,7 @@
 | Command     | Arguments                       | Descrption                                             | Player  | Operator |
 |-------------|---------------------------------|--------------------------------------------------------|---------|----------|
-| /mute       | `<targerPlayer> <time> <reason>`  |  Mute player on chat                                   |         |  x       |
-| /unmute     | `<targerPlayer>`                  |  Unmute player on chat                                 |         |  x       |
+| /mute       | `<targetPlayer> <time> <reason>`  |  Mute player on chat                                   |         |  x       |
+| /unmute     | `<targetPlayer, targetUUID>`                  |  Unmute player on chat                                 |         |  x       |
 | /tpall      | `-`                               | Teleports all players to you                           |         |  x       |
 | /kickall    | `<none, reason>`                  | Kick all players from server                           |         |  x       |
 | /broadcast  | `<message>`                       | Broadcast message to all players                       |         |  x       |
@@ -15,7 +15,7 @@
 | /speed      | `<speed> <none, targetPlayer>`    | Change player walk or fly speed                        |         |  x       |
 | /up         |  `<number>`                       | Teleports you x blocks up or down                              |         |  x       |
 | /tempban    | `<targetPlayer> <time> <reaon>`   | Ban player                                             |         |  x       |
-| /unban      | `<targetPlayer>`                  | Unban player                                           |         |  x       |
+| /unban      | `<targetPlayer, targetUUID>`                  | Unban player                                           |         |  x       |
 | /check      | `<bans,mutes>`                    | Check players bans/mutes                               |         |  x       |
 | /head       | `<targetPlayer> <none, amount>`    | 	Gives you player head                                  |         |  x       |
 | /invsee       | `<targetPlayer>`    | See player inventory                                  |         |  x       |
