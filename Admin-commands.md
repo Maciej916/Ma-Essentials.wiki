@@ -20,6 +20,7 @@
 | /head       | `<targetPlayer> <none, amount>`    | 	Gives you player head                                  |         |  x       |
 | /invsee       | `<targetPlayer>`    | See player inventory                                  |         |  x       |
 | /repair       | `-`    | Repair item in your hand                                  |         |  x       |
+| /hat       | `-`    | 	Put item in hand as hat                                  |         |  x       |
 
 Time formatting: [URL](https://github.com/Maciej916/Ma-Essentials/wiki/Time-patterns)
 
